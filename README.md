@@ -10,7 +10,7 @@
 - Platform Engineer at Banco Itaú, working mainly with Datadog and observability in general.
 - Currently pursuing two bachelor's degrees at UFABC: Science &amp; Technology (BC&amp;T) and Data Science.
 - AWS Certified Cloud Practitioner.
-- Building PassMind, a certification-prep platform for cloud and observability exams (Datadog, AWS, Kubernetes, OpenTelemetry) with AI-generated practice questions and guided study trails.
+- Building [PassMind](https://passmind.app/), a certification-prep platform for cloud and observability exams (Datadog, AWS, Kubernetes, OpenTelemetry) with AI-generated practice questions and guided study trails.
 - Also building [ufabc-mcp](https://github.com/kaykyb/ufabc-mcp), a Go MCP server that exposes UFABC's academic systems to AI assistants.
 - Based in São Paulo, Brazil.
 
@@ -25,13 +25,6 @@
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lucamorim&show_icons=true&theme=tokyonight" height="165" alt="Lucas's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucamorim&layout=compact&theme=tokyonight" height="165" alt="Top languages" />
-</p>
 
 ### Let's connect
 
