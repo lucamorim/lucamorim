@@ -9,7 +9,7 @@
 
 - Platform Engineer at Banco Itaú, working mainly with Datadog and observability in general.
 - Currently pursuing two bachelor's degrees at UFABC: Science &amp; Technology (BC&amp;T) and Data Science.
-- AWS Certified Cloud Practitioner.
+- AWS Certified Cloud Practitioner and Datadog Fundamentals Certified.
 - Building [PassMind](https://passmind.app/), a certification-prep platform for cloud and observability exams (Datadog, AWS, Kubernetes, OpenTelemetry) with AI-generated practice questions and guided study trails.
 - Also building [ufabc-mcp](https://github.com/kaykyb/ufabc-mcp), a Go MCP server that exposes UFABC's academic systems to AI assistants.
 - Based in São Paulo, Brazil.
